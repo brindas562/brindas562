@@ -2,7 +2,7 @@
 
 # Hi, I'm Brinda 👋
 
-### Full-Stack & Systems Developer · JavaScript, Python & C++
+### Systems & Full-Stack Developer · C++, React & MySQL
 
 [![GitHub](https://img.shields.io/badge/BRINDAS562-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/brindas562)
 [![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brindas675@gmail.com)
@@ -20,8 +20,6 @@ I like understanding how things work under the hood. My projects range from a st
 <div align="center">
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
