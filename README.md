@@ -45,37 +45,6 @@ I like understanding how things work under the hood. My projects range from a st
 <tr>
 <td width="50%" valign="top">
 
-### 🗄️ [KV-Store](https://github.com/brindas562/KV-Store)
-**Persistent key-value storage engine in C++17**
-
-- Write-ahead log plus an in-memory table that flushes to sorted SSTables at 10,000 keys
-- Per-SSTable Bloom filter (double hashing, 1% target false-positive rate) and sparse index to skip disk reads on misses
-- Automatic compaction merges 10 SSTables into one and drops deleted keys
-- TCP server (`SET` / `GET` / `DEL` / `STATS`) with reader-writer locking and background WAL group-commit
-- 13-test suite covering crash recovery, compaction and a 50,000+ key dataset, all passing
-- No external libraries
-
-`C++17` `TCP` `Multithreading` `Bloom Filter` `SSTable`
-
-</td>
-<td width="50%" valign="top">
-
-### 📨 [YAK: Yet Another Kafka](https://github.com/brindas562/yak-yet-another-kafka)
-**Kafka-inspired distributed message broker**
-
-- Leader election with a Redis lease (`SET NX EX`) and automatic failover when the leader stops renewing
-- Synchronous replication: the leader commits only after the follower acknowledges
-- High-water-mark semantics so consumers never read unreplicated messages
-- Leader-aware producer and consumer that re-discover the leader on failure; consumer offsets checkpointed to disk
-- Append-only log per broker, Redis run through Docker Compose
-
-`Python` `FastAPI` `Redis` `Docker` `Distributed Systems`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### 🎟️ [EventHub](https://github.com/brindas562/EventHub)
 **Full-stack event booking & management platform**
 
